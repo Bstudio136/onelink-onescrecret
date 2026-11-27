@@ -13,6 +13,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-121013?style=for-the-badge&logo=github&logoColor=white)
+![License-Proprietary](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
 A minimalist, zero-knowledge, and fully client-side secret sharing tool. Designed with a premium black and gold theme, smooth animations, and a highly secure architecture where the server never sees your data.
 
@@ -80,7 +81,11 @@ To adapt this tool to your own branding:
 
 ## 📄 License
 
-This project is licensed under the **MIT Non-Commercial & No-Derivatives License (Restricted MIT)**. You are free to use the Software as-is for free, but modifying, reselling, or sublicensing the code is strictly forbidden. See the [LICENSE](LICENSE) file for details.
+This project is the personal property of **Bstudio136**. All rights reserved.
+
+You are welcome to **contribute to improving the project** (via pull requests, bug reports, or feature suggestions) exclusively through the official repository. 
+
+However, it is strictly forbidden to copy, modify for your own personal use, distribute, or sell this software (or any derivative work). See the [LICENSE](LICENSE) file for details.
 
 <a href="https://hiddenswap.com/pay/AgRPwfFe" target="_blank" rel="noopener"><img src="https://hiddenswap.com/pay/AgRPwfFe/button.svg" alt="Donate with any coin" width="247" height="44"></a>
 
@@ -94,6 +99,7 @@ This project is licensed under the **MIT Non-Commercial & No-Derivatives License
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-121013?style=for-the-badge&logo=github&logoColor=white)
+![License-Proprietary](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
 Un outil minimaliste, zéro-knowledge et 100% côté client pour partager des secrets. Conçu avec un thème premium noir et or, des animations fluides et une architecture hautement sécurisée où le serveur ne voit jamais vos données.
 
@@ -161,6 +167,10 @@ Pour adapter cet outil à votre propre image :
 
 ## 📄 Licence
 
-Ce projet est sous **Licence MIT Restreinte (MIT Non-Commercial & No-Derivatives License)**. Vous êtes libre de l'utiliser gratuitement tel quel, mais toute modification, sous-licence ou revente est strictement interdite. Consultez le fichier [LICENSE](LICENSE) pour plus de détails.
+Ce projet est la propriété personnelle de **Bstudio136**. Tous droits réservés.
+
+Vous êtes invités à **contribuer à l'amélioration du projet** (via des pull requests, rapports de bugs ou suggestions de fonctionnalités) exclusivement via le dépôt officiel. 
+
+Cependant, il est strictement interdit de copier, modifier pour votre usage personnel, distribuer ou vendre ce logiciel (ou toute œuvre dérivée). Consultez le fichier [LICENSE](LICENSE) pour plus de détails.
 
 <a href="https://hiddenswap.com/pay/AgRPwfFe" target="_blank" rel="noopener"><img src="https://hiddenswap.com/pay/AgRPwfFe/button.svg" alt="Donate with any coin" width="247" height="44"></a>
